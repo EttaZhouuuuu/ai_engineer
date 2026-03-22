@@ -1,0 +1,41 @@
+# Environment
+.env
+.env.local
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Data (vector DB, cache)
+data/chroma_db/
+data/chroma.sqlite3
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+
+# Frontend build
+frontend/dist/
+frontend/.parcel-cache/
+
+# Python build
+*.so
+*.egg
